@@ -18,7 +18,7 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: "The Cosmo Store - Premium Beauty & Cosmetics Reviews",
+  title: "Bestcosmeticsstore.com - Premium Beauty & Cosmetics Reviews",
   description: "Discover the best skincare and makeup products with expert reviews and curated selections from Amazon",
   generator: "v0.app",
 }

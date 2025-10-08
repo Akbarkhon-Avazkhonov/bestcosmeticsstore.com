@@ -58,7 +58,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-playfair text-4xl lg:text-5xl font-bold text-foreground mb-6">
-              Why choose The Cosmo Store?
+              Why choose Bestcosmeticsstore.com?
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
               We're dedicated to helping you find the perfect beauty products through honest reviews and expert
@@ -454,7 +454,7 @@ export default function HomePage() {
             {[
               {
                 name: "Sarah Johnson",
-                review: "The Cosmo Store helped me find the perfect skincare routine. My skin has never looked better!",
+                review: "Bestcosmeticsstore.com helped me find the perfect skincare routine. My skin has never looked better!",
                 rating: 5,
               },
               {

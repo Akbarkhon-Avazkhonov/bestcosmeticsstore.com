@@ -20,7 +20,7 @@ export default function AboutPage() {
             Your trusted beauty experts
           </h1>
           <p className="text-xl text-muted-foreground leading-relaxed">
-            At The Cosmo Store, we're passionate about helping you discover the perfect beauty products through honest
+            At Bestcosmeticsstore.com, we're passionate about helping you discover the perfect beauty products through honest
             reviews, expert insights, and carefully curated recommendations.
           </p>
         </div>
@@ -34,7 +34,7 @@ export default function AboutPage() {
               <h2 className="font-playfair text-3xl font-bold text-foreground mb-6">Our Story</h2>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  Founded in 2023, The Cosmo Store began as a passion project by beauty enthusiasts who were frustrated
+                  Founded in 2023, Bestcosmeticsstore.com began as a passion project by beauty enthusiasts who were frustrated
                   with biased product reviews and misleading marketing claims.
                 </p>
                 <p>

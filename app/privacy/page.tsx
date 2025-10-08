@@ -27,7 +27,7 @@ export default function PrivacyPage() {
               <div>
                 <h2 className="font-playfair text-2xl font-bold mb-4">Introduction</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  At The Cosmo Store ("we," "our," or "us"), we are committed to protecting your privacy and personal
+                  At Bestcosmeticsstore.com ("we," "our," or "us"), we are committed to protecting your privacy and personal
                   information. This Privacy Policy explains how we collect, use, disclose, and safeguard your
                   information when you visit our website thecosmostore.com (the "Site") and use our services.
                 </p>

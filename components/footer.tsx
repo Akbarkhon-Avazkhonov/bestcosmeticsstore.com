@@ -6,7 +6,7 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="col-span-1 md:col-span-2">
-            <div className="font-playfair text-2xl font-bold text-primary mb-4">The Cosmo Store</div>
+            <div className="font-playfair text-2xl font-bold text-primary mb-4">Bestcosmeticsstore.com</div>
             <p className="text-muted-foreground mb-4 max-w-md">
               Your trusted source for premium beauty and cosmetics reviews. Discover the best skincare and makeup
               products curated just for you.
@@ -43,7 +43,7 @@ export function Footer() {
 
         <div className="border-t border-border mt-8 pt-8 text-center text-sm text-muted-foreground">
           <p>
-            © 2025 The Cosmo Store. All rights reserved. Amazon Associate Program participant. 🛒 As an Amazon
+            © 2025 Bestcosmeticsstore.com. All rights reserved. Amazon Associate Program participant. 🛒 As an Amazon
             Associate, we earn from qualifying purchases.
           </p>
         </div>

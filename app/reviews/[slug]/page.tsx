@@ -37,7 +37,7 @@ const products = {
     ],
     cons: ["May oxidize if not stored properly", "Slight tingling on first use", "Dropper can be messy"],
     amazonUrl:
-      "https://www.amazon.com/Roche-Posay-vitamin-renovator-radiance/dp/B07PM79MSC/ref=sr_1_1?crid=2PHD8ZUN2KMQO&dib=eyJ2IjoiMSJ9.Aabz5bLk7tsy2ezVq-1wmct0aJdboI0kh5lkeBb3VbyF5lWt2qODzDgZLCWKjYrLiQmy4TJX3jEeM7M_RR2RnbTEVFq6Qw2FGcPULbzO59nEJ_qItPfG4dxy6XxVa4p9Dy2nadwTtBXsgXGAP2aITvspKb1wquwZBCN2NrVveSaRXH98BZCBdC_eydQgRc44Mpi5Kpz0HaiyiKKjHEYlRWAwGE4TmMyKVi8kWYkktTbbL3iFqA-iXFwBNEuxAlSiAuyIPaIzL1nxBJgWScBJ9E6Er4QQ4hLt_jhT7Q_Qbaw.pTxNYcR_fecjLT1dhY_cWyjOgUVs0JmJv1j3JwHpcdw&dib_tag=se&keywords=La+Roche-Posay+Vitamin+C+Face+Serum&qid=1759825409&sprefix=la+roche-posay+vitamin+c+face+serum%2Caps%2C739&sr=8-1",
+      "https://www.amazon.com/Roche-Posay-vitamin-renovator-radiance/dp/B07PM79MSC",
     overallScore: 4.8,
     effectiveness: 4.9,
     value: 4.7,
@@ -76,7 +76,7 @@ The dark glass bottle with dropper is practical for preserving the vitamin C's p
     ],
     cons: ["May increase sun sensitivity", "Jar packaging requires clean hands", "Build-up time for results"],
     amazonUrl:
-      "https://www.amazon.com/SimplyVital-Collagen-Face-Moisturizer-Anti-Aging/dp/B0DFD4N1Z4/ref=sr_1_1_sspa?crid=3HVB0NIUMTAKT&dib=eyJ2IjoiMSJ9.hU1aIbgX7QLtEDCdtVia2vSGxFS41I65IWTlLuBwKq5a3Lr8reZmLkFE_g1IrBRcY6cHPVwUtz4CZw53ou6QfkqedLcf3rLzAtWeg48HWBZ7GtrxHmSHiGAjK1CWpN14NQx8DxgMsGnqjf4glHgq2oV28wkf1pAjvlmQUt6Gty6M2MX3E7X3g-KnDyI3quI-h5GGuNIfuTcX1n73FPLZHIxilZUo4vnJwBHmWYAe8MGKikNMt-73n17HZvp6EMTCOi-UY8HMYnoZw8jqzVfMA8LapWJUniy4YRmfzZV3zRA.E5PPrOLzgbeUqYMWM1DAv9q75BweL5iwg4_6A5gbyBw&dib_tag=se&keywords=Collagen%2BFace%2BMoisturizer%2BCream&qid=1759825434&sprefix=collagen%2Bface%2Bmoisturizer%2Bcream%2Caps%2C268&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1",
+      "https://www.amazon.com/SimplyVital-Collagen-Face-Moisturizer-Anti-Aging/dp/B0DFD4N1Z4",
     overallScore: 4.7,
     effectiveness: 4.8,
     value: 4.7,
@@ -115,7 +115,7 @@ The jar is recyclable and substantial, though I use a spatula for hygiene. For t
     ],
     cons: ["Removal requires oil-based cleanser", "Can feel drying if not prepped", "Limited shade variety"],
     amazonUrl:
-      "https://www.amazon.com/Wonderskin-Blading-Lasting-Waterproof-Transfer/dp/B0BGSW6XBP/ref=sr_1_1_sspa?crid=3JEID0V5EI1LD&dib=eyJ2IjoiMSJ9.-g6-spG3QVd5OCkecFtgQwqHWO0ni0j5lmdgmb7vhegJqgk4GjnuyjT31AL_3swTYW5-EPpK6Q0KKcDQn9ezWbHTundiRVINuARnjkF9J_AzEjWNfZ6x6QksDJnb8tCcdurck0BN9qOOG7JXtIgFzHYbSCEidf4zKPW46aYhuRJ81XWRDmY6YDrqHBbeYXt6G1Mc99wuLKNN8dMbZjSGsSDanq8kmO4BNVjtIcprWoPD3W0MY89_vwgqAFcxnffd0wW14QcVNZIp-JP-JVN7HtMfIvEC3dveaRmzHzpb1CE.QuwRmBM_8EvZZ4AMOafQFowg1qtRYusWT-FMNU_FftU&dib_tag=se&keywords=Wonderskin+Lip+Stain+Blading+Long-Lasting&qid=1759825485&sprefix=wonderskin+lip+stain+blading+long-lasting%2Caps%2C264&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1",
+      "https://www.amazon.com/Wonderskin-Blading-Lasting-Waterproof-Transfer/dp/B0BGSW6XBP",
     overallScore: 4.6,
     effectiveness: 4.7,
     value: 4.6,
@@ -154,7 +154,7 @@ Removal takes effort - micellar water alone won't cut it; I need an oil cleanser
     ],
     cons: ["Low lather may feel insufficient", "Not ideal for heavy makeup removal", "Bottle size runs small"],
     amazonUrl:
-      "https://www.amazon.com/ANUA-Heartleaf-Cleansing-Cleanser-Blackheads/dp/B0BN2PX8V3/ref=sr_1_2_sspa?crid=3QDNYCSAGGR8I&dib=eyJ2IjoiMSJ9.aXhoyO0RXoxIS1m69IxMbMRWcgp6ONEeclLjmOY3e-1ujVRfGyHfG3GTPmEXChZF5mZHQDDGdELpuDlglobg3UXmZuMqpilsHd1LGflHPhAhMGDrPtpRKKozV4JiNCZHjJKrSePWrIgbRt3ygsbLTBN5Hk9Lt5M0qHMaLvrBs_0AxSw5jVRCrdZo-_jkEnmUBf9y1yUQS-X0yqglHVpBK4UNY4Xpd76DJU11LcgWeBV-Bmn42wNhyadLFsuTnpQgZJh22yLxnLquVl5Zb40KVGW_uu1jvLZ9GMRlHnWzuZ0.pmNX54oWDZu5ammcP2dFdwE-S0B2v9p6RUha7z6cjjQ&dib_tag=se&keywords=ANUA+Heartleaf+77%25+Soothing+Cleanser&qid=1759825535&sprefix=anua+heartleaf+77%25+soothing+cleanser%2Caps%2C236&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1",
+      "https://www.amazon.com/ANUA-Heartleaf-Cleansing-Cleanser-Blackheads/dp/B0BN2PX8V3",
     overallScore: 4.7,
     effectiveness: 4.8,
     value: 4.7,
@@ -193,7 +193,7 @@ The pump bottle is travel-friendly and hygienic, with a fresh, herbal scent that
     ],
     cons: ["Some shades similar in tone", "Shimmers need primer", "Compact but bulky for travel"],
     amazonUrl:
-      "https://www.amazon.com/URBAN-DECAY-Eyeshadow-Everyday-Cruelty-free/dp/B095PSJ7QV/ref=sr_1_2?crid=3KEFQDGQWQHK7&dib=eyJ2IjoiMSJ9.LIQw8sbp_zLXgBgXWkKVzL0PzaGaaQrvM_x-cBpFEE6zoDc79Vd9JjDwxXHqmP43D1wgvYpak-vuY_bbFOwePC9DX43zrIjdDxgiwFoytkTEWonGLKbdOUKz3aWygGqhT33zOTz_x1TgnCI7OjP6ZySvt0FyiGzrwdya6KGcV_StMqPwywBE2oblWW6lCe2viF1HAb7-xGI5RaxbhAavJceJRPUVG8l8qTPzFi1fIZywBXlUgM5AlEF_ROl3BcJLtrLiCJzxHj6P-9XW-bR1OJJF6wlZEGNlIjFjl-wzm0Y.xpmHETLLXEwyr_v8ptphISa5l_89_AzzJXWXANeXKqw&dib_tag=se&keywords=Urban+Decay+Naked+Eyeshadow+Palette&qid=1759825569&sprefix=urban+decay+naked+eyeshadow+palette%2Caps%2C249&sr=8-2",
+      "https://www.amazon.com/URBAN-DECAY-Eyeshadow-Everyday-Cruelty-free/dp/B095PSJ7QV",
     overallScore: 4.8,
     effectiveness: 4.9,
     value: 4.7,
@@ -232,7 +232,7 @@ The sturdy case with full mirror is a bonus for on-the-go touch-ups, though it's
     ],
     cons: ["Scent may be strong for some", "Jar less sanitary than pump", "Milder results for deep lines"],
     amazonUrl:
-      "https://www.amazon.com/LOreal-Paris-Revitalift-Moisturizer-Hyaluronic/dp/B008EKY8VK/ref=sr_1_3?crid=T03CBLISI8O6&dib=eyJ2IjoiMSJ9.cByuxToRhbwnzqVB9sSEGHZwl0xJXFL8-F3ts1vFC21E2p9y9bf7N7qOokDkshpWsQKxBMLiv7KCbI8hwaJiGOZAEKpw_uuFU6v5h3nAGQfNn2gJVXomQc34GHJcWmzJXXXT8qgpKiiedBnyN4aN1KMkJL3UMPRuY3zwQLCjYmTkp81zbpUeQwOk8nvSK_8EQdKd_9gjEg7NGbBctYo2Z23w44Bn1MZLLAWfjSjaugKSDJLl4ST7xW4_Gn3abGjSeyTTINWCYwDPcwoGJxD4_ei8frFF62jSLqV0S0BW0Ww.bvhV-HxTpXhNKA9D__c5zc3tJRBRhVInUi7kY_9yhf0&dib_tag=se&keywords=L%27Oreal+Paris+Revitalift+Anti-Aging+Moisturizer&qid=1759825603&sprefix=l%27oreal+paris+revitalift+anti-aging+moisturizer%2Caps%2C260&sr=8-3",
+      "https://www.amazon.com/LOreal-Paris-Revitalift-Moisturizer-Hyaluronic/dp/B008EKY8VK",
     overallScore: 4.9,
     effectiveness: 4.9,
     value: 5.0,
@@ -270,7 +270,7 @@ The jar is generous-sized and easy to scoop, though a spatula helps with hygiene
     ],
     cons: ["Wand may be too curved for some", "Dries down fast", "Average volume boost"],
     amazonUrl:
-      "https://www.amazon.com/Thrive-Causemetics-Extensions-Lengthening-Volumizing/dp/B0F566TFJN/ref=sr_1_1_sspa?crid=K0VTVRC2QPZX&dib=eyJ2IjoiMSJ9.e9HUgQquiiTaGIONvpzru6CbRipdmyy4CiF971ckyyjMI89_UTwrUh2Nxyk5noTDSvMoS_-UZIEC8dYJPOj-kcLujAXGCYgD-K8ud2pUQ5njAYDr48YeICMi5obQ2FsCdBVq1QrlatYI8vaa8hsnzmt55tqgfdm3mCOZMsz1yXsEFCd5z2dl1SFitdn8pofpEgfTaPpf7RexDm-93CdDS90dBt36D_M6nL0-k-ptg5fzd3XYRMV1zMHsqQz6UBMhPoHTVDtwXCaECpxtdSRBM-4wEDygktk52e8R0wMRdW4.3C_Pcv1_V4svt7nb8CDgqMBTsuKVy5NQ0PW3alGB9S8&dib_tag=se&keywords=Thrive+Causemetics+Liquid+Lash+Extensions+Mascara&qid=1759825625&sprefix=thrive+causemetics+liquid+lash+extensions+mascara%2Caps%2C236&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1",
+      "https://www.amazon.com/Thrive-Causemetics-Extensions-Lengthening-Volumizing/dp/B0F566TFJN",
     overallScore: 4.5,
     effectiveness: 4.6,
     value: 4.5,
@@ -346,7 +346,7 @@ Glass jar's elegant but use spatula. Scent's clean, fades fast. Worth every penn
     ],
     cons: ["Sheer for full coverage needs", "Pump dispenses generously", "Matte finish requires glow add"],
     amazonUrl:
-      "https://www.amazon.com/bareMinerals-Original-Mineral-Foundation-Spectrum/dp/B007HTXER8/ref=sr_1_1?crid=1GV42ZQ4KP8EW&dib=eyJ2IjoiMSJ9.VgSNjV1xDnsYD7KSQ1aYRPKOD2v9l6AD1AvTIMAOe-3fXrlIJGah6SJ-KDKrKysUI9K-X38nj44SdLb6S0SX3_V4_NoCr0-NPEYXl4aJfFxixPj05Rrl1GRKPgUNDkcQtGmjqyPxL3JztMqbWGgVLpabMKCpLzOhMQHlGU6M6FWQ2hVCU_4BzYlz33xSMaAYUVxxZvD1aoC1IYUTKabs8Vda89wkE9-lJDGd6a0Z8hLkxZvIKJjdhoFJzswjwJwUq6pyW85IubdCQDleREJkWeqOgT_MRU3ALLfu4jz3pf0.rQPFcYkT8utZF3zX2jJMLnWKfJhOijPLa4U91uT_lTo&dib_tag=se&keywords=Bare+Minerals+Original+Liquid+Mineral+Foundation&qid=1759825687&sprefix=bare+minerals+original+liquid+mineral+foundation%2Caps%2C289&sr=8-1",
+      "https://www.amazon.com/bareMinerals-Original-Mineral-Foundation-Spectrum/dp/B007HTXER8",
     overallScore: 4.7,
     effectiveness: 4.8,
     value: 4.6,
@@ -380,7 +380,7 @@ Dropper bottle's precise, recyclable. At $43, it's premium natural coverage. Eve
     ],
     cons: ["Minimal lather may feel unusual", "Not ideal for heavy makeup removal", "Pump bottle can clog"],
     amazonUrl:
-      "https://www.amazon.com/CeraVe-Hydrating-Facial-Cleanser-Fragrance/dp/B01MSSDEPK/ref=sr_1_5?crid=1ZDFWW23SMX3O&dib=eyJ2IjoiMSJ9.APzV_En2JNWzK7v-DbDPDpnLCvTExeBlICcoyActPHjEA6ocCroSUy6g_og5vqCNoV2QIMpmgWObtEFqtBeWF5hYWegbZrD5n-pIeTypB-ooRMSo-NOuV7EMsy5019Zd9D4TF3rUgdZfIlpckVHegZDFdGb8dChLZrbCq9TCYeOpjXQ8CckJdpyNs8juE_EtY2U48yY-UGiztvLSA8IH8pfp2njcgwv2fGzDA-1rGOoa4vJNYDuEVFFwz8YWnY0FZJh22yLxnLquVl5Zb40KVFfefcWH5hQkza_qXtxlJk0.VYBNLT-RqcUFsqU2jVZdMdEz_VJwoUxMtqlve8L-LL0&dib_tag=se&keywords=CeraVe+Hydrating+Facial+Cleanser&qid=1759825131&sprefix=cerave+hydrating+facial+cleanser%2Caps%2C768&sr=8-5",
+      "https://www.amazon.com/CeraVe-Hydrating-Facial-Cleanser-Fragrance/dp/B01MSSDEPK",
     overallScore: 4.7,
     effectiveness: 4.8,
     value: 5.0,
@@ -458,7 +458,7 @@ The dropper bottle is functional but basic, and the serum can oxidize if exposed
     ],
     cons: ["Needs frequent reapplication", "Scent may be too sweet for some", "Pricey for a lip gloss"],
     amazonUrl:
-      "https://www.amazon.com/FENTY-BEAUTY-RIHANNA-Universal-Luminizer/dp/B098CG8NVN/ref=sr_1_4?crid=2MHA7NTWPRW76&dib=eyJ2IjoiMSJ9.TTLHmSaFHePidMRsnyK_JLfzeqU1OjBiJWqYHsAy-1WKFf7E5pY7_BFHod3U67ZooNfP2xUTL0bCeFVRHbS_4JrYh6qYUHN_4LZRu9D48unGJRBfPkl_UKNDmVxj43tzUnHntw1VEqFG9x7nrz_Y0A6QsR7tl5OCg0MCN3b-4T3Q_18R_Vg-3N2QDQKbzYlvwGrd3EjMoSpUcLYo86Tk8Xu1ciIhlzvlc6BEcDn64fJxrawZoZPWFm7vQrFEGeiGSMyfZgAOeH_VhtJ75dzNyA2RroqOtO9p-5dIAVqhOjw.bnlQYDO0iuUxnHJfdxZBdvde8T38U9q6n1_kgj_Nhfg&dib_tag=se&keywords=Fenty+Beauty+Gloss+Bomb+Universal+Lip+Luminizer&qid=1759855543&sprefix=fenty+beauty+gloss+bomb+universal+lip+luminizer%2Caps%2C1099&sr=8-4",
+      "https://www.amazon.com/FENTY-BEAUTY-RIHANNA-Universal-Luminizer/dp/B098CG8NVN",
     overallScore: 4.7,
     effectiveness: 4.8,
     value: 4.5,
@@ -530,17 +530,7 @@ export default async function ProductReviewPage({ params }: PageProps) {
                   className="w-full h-full object-cover"
                 />
               </div>
-              <div className="grid grid-cols-3 gap-4">
-                {product.images.slice(1).map((image, index) => (
-                  <div key={index} className="aspect-square rounded-lg overflow-hidden bg-muted cursor-pointer">
-                    <img
-                      src={image || "/placeholder.svg"}
-                      alt={`${product.name} ${index + 2}`}
-                      className="w-full h-full object-cover hover:scale-105 transition-transform"
-                    />
-                  </div>
-                ))}
-              </div>
+ 
             </div>
 
             {/* Product Info */}
@@ -743,19 +733,7 @@ export default async function ProductReviewPage({ params }: PageProps) {
                 </CardContent>
               </Card>
 
-              {/* Buy Now CTA */}
-              <Card className="bg-primary text-primary-foreground">
-                <CardContent className="p-6 text-center">
-                  <h3 className="font-semibold text-lg mb-2">Ready to try it?</h3>
-                  <p className="text-sm opacity-90 mb-4">Get the best price on Amazon</p>
-                  <Button variant="secondary" size="lg" className="w-full" asChild>
-                    <a href={product.amazonUrl} target="_blank" rel="noopener noreferrer">
-                      <ShoppingCart className="h-5 w-5 mr-2" />
-                      Buy Now - {product.price}
-                    </a>
-                  </Button>
-                </CardContent>
-              </Card>
+
             </div>
           </div>
         </div>

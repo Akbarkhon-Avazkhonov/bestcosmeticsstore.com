@@ -27,7 +27,7 @@ export default function TermsPage() {
               <div>
                 <h2 className="font-playfair text-2xl font-bold mb-4">Agreement to Terms</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  By accessing and using The Cosmo Store website (thecosmostore.com), you accept and agree to be bound
+                  By accessing and using Bestcosmeticsstore.com website (thecosmostore.com), you accept and agree to be bound
                   by the terms and provision of this agreement. If you do not agree to abide by the above, please do not
                   use this service.
                 </p>
@@ -37,7 +37,7 @@ export default function TermsPage() {
                 <h2 className="font-playfair text-2xl font-bold mb-4">Use License</h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    Permission is granted to temporarily download one copy of the materials on The Cosmo Store's website
+                    Permission is granted to temporarily download one copy of the materials on Bestcosmeticsstore.com's website
                     for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer
                     of title, and under this license you may not:
                   </p>
@@ -59,7 +59,7 @@ export default function TermsPage() {
                   <div>
                     <h3 className="font-semibold text-foreground mb-2">Our Content</h3>
                     <p>
-                      All reviews, articles, and content on The Cosmo Store are based on our honest opinions and
+                      All reviews, articles, and content on Bestcosmeticsstore.com are based on our honest opinions and
                       experiences. We strive to provide accurate and helpful information, but individual results may
                       vary.
                     </p>
@@ -79,7 +79,7 @@ export default function TermsPage() {
               <div>
                 <h2 className="font-playfair text-2xl font-bold mb-4">Affiliate Disclosure</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  The Cosmo Store participates in the Amazon Associates Program and other affiliate programs. We may
+                  Bestcosmeticsstore.com participates in the Amazon Associates Program and other affiliate programs. We may
                   earn commissions from qualifying purchases made through our affiliate links. This does not affect the
                   price you pay or influence our reviews and recommendations.
                 </p>
@@ -89,13 +89,13 @@ export default function TermsPage() {
                 <h2 className="font-playfair text-2xl font-bold mb-4">Disclaimer</h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    The materials on The Cosmo Store's website are provided on an 'as is' basis. The Cosmo Store makes
+                    The materials on Bestcosmeticsstore.com's website are provided on an 'as is' basis. Bestcosmeticsstore.com makes
                     no warranties, expressed or implied, and hereby disclaims and negates all other warranties
                     including, without limitation, implied warranties or conditions of merchantability, fitness for a
                     particular purpose, or non-infringement of intellectual property or other violation of rights.
                   </p>
                   <p>
-                    Further, The Cosmo Store does not warrant or make any representations concerning the accuracy,
+                    Further, Bestcosmeticsstore.com does not warrant or make any representations concerning the accuracy,
                     likely results, or reliability of the use of the materials on its website or otherwise relating to
                     such materials or on any sites linked to this site.
                   </p>
@@ -105,9 +105,9 @@ export default function TermsPage() {
               <div>
                 <h2 className="font-playfair text-2xl font-bold mb-4">Limitations</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  In no event shall The Cosmo Store or its suppliers be liable for any damages (including, without
+                  In no event shall Bestcosmeticsstore.com or its suppliers be liable for any damages (including, without
                   limitation, damages for loss of data or profit, or due to business interruption) arising out of the
-                  use or inability to use the materials on The Cosmo Store's website, even if The Cosmo Store or its
+                  use or inability to use the materials on Bestcosmeticsstore.com's website, even if Bestcosmeticsstore.com or its
                   authorized representative has been notified orally or in writing of the possibility of such damage.
                 </p>
               </div>
@@ -115,9 +115,9 @@ export default function TermsPage() {
               <div>
                 <h2 className="font-playfair text-2xl font-bold mb-4">Accuracy of Materials</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  The materials appearing on The Cosmo Store's website could include technical, typographical, or
-                  photographic errors. The Cosmo Store does not warrant that any of the materials on its website are
-                  accurate, complete, or current. The Cosmo Store may make changes to the materials contained on its
+                  The materials appearing on Bestcosmeticsstore.com's website could include technical, typographical, or
+                  photographic errors. Bestcosmeticsstore.com does not warrant that any of the materials on its website are
+                  accurate, complete, or current. Bestcosmeticsstore.com may make changes to the materials contained on its
                   website at any time without notice.
                 </p>
               </div>
@@ -125,7 +125,7 @@ export default function TermsPage() {
               <div>
                 <h2 className="font-playfair text-2xl font-bold mb-4">Links</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  The Cosmo Store has not reviewed all of the sites linked to our website and is not responsible for the
+                  Bestcosmeticsstore.com has not reviewed all of the sites linked to our website and is not responsible for the
                   contents of any such linked site. The inclusion of any link does not imply endorsement by The Cosmo
                   Store of the site. Use of any such linked website is at the user's own risk.
                 </p>
@@ -134,7 +134,7 @@ export default function TermsPage() {
               <div>
                 <h2 className="font-playfair text-2xl font-bold mb-4">Modifications</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  The Cosmo Store may revise these terms of service for its website at any time without notice. By using
+                  Bestcosmeticsstore.com may revise these terms of service for its website at any time without notice. By using
                   this website, you are agreeing to be bound by the then current version of these terms of service.
                 </p>
               </div>
