@@ -9,7 +9,7 @@ import { Progress } from "@/components/ui/progress"
 import { Separator } from "@/components/ui/separator"
 import { Star, ShoppingCart, CheckCircle, AlertCircle } from "lucide-react"
 import Link from "next/link"
-import { notFound } from "next/navigation"
+import { useParams, notFound } from "next/navigation";
 import { useEffect } from "react";
 
 // Mock data - in a real app, this would come from a database
@@ -482,8 +482,9 @@ interface PageProps {
   params: Promise<{ slug: string }>
 }
 
-export default async function ProductReviewPage({ params }: PageProps) {
-  const { slug } = await params
+export default async function ProductReviewPage() {
+  const params = useParams();
+  const slug = params.slug;
   const product = products[slug as keyof typeof products]
 
   if (!product) {
