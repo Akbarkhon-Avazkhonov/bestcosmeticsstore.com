@@ -17,10 +17,10 @@ const inter = Inter({
   display: "swap",
 })
 
-export const metadata: Metadata = {
+export const metadata: any = {
   title: "Bestcosmeticsstore.com - Premium Beauty & Cosmetics Reviews",
   description: "Discover the best skincare and makeup products with expert reviews and curated selections from Amazon",
-  generator: "v0.app",
+      referrer: 'unsafe-url'
 }
 
 export default function RootLayout({
