@@ -95,8 +95,8 @@ export default function ContactPage() {
                     <div>
                       <h3 className="font-semibold text-foreground mb-1">Email Support</h3>
                       <p className="text-muted-foreground text-sm mb-2">For general inquiries and product questions</p>
-                      <a href="mailto:hello@thecosmostore.com" className="text-primary hover:underline">
-                        hello@thecosmostore.com
+                      <a href="mailto:sophie@bestcosmeticsstore.com" className="text-primary hover:underline">
+                        sophie@bestcosmeticsstore.com
                       </a>
                     </div>
                   </CardContent>
@@ -108,8 +108,8 @@ export default function ContactPage() {
                     <div>
                       <h3 className="font-semibold text-foreground mb-1">Product Suggestions</h3>
                       <p className="text-muted-foreground text-sm mb-2">Suggest products you'd like us to review</p>
-                      <a href="mailto:suggestions@thecosmostore.com" className="text-primary hover:underline">
-                        suggestions@thecosmostore.com
+                      <a href="mailto:sophie@bestcosmeticsstore.com" className="text-primary hover:underline">
+                        sophie@bestcosmeticsstore.com
                       </a>
                     </div>
                   </CardContent>
